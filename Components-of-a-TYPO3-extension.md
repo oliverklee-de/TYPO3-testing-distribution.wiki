@@ -36,13 +36,16 @@ A minimal example:
 ## Create Database Model
 
 * add `example-extension/ext_tables.sql`
-* create database table for model example
- * table name has following structure: `tx_{extension key without underscores}_domain_model_{model name}`
+* create database schema
+  * each entity is represented by one database table 
+    * table name has following structure: `tx_{extension key without underscores}_domain_model_{entity name}`
+    * each entity property is represented by one database column  
+
 ```sql
 CREATE TABLE tx_exampleextension_domain_model_example (
     title       varchar(255)     DEFAULT ''  NOT NULL,
     description text             DEFAULT '',
-    isFancy     tinyint(1)       DEFAULT '1'
+    foo_foo     tinyint(1)       DEFAULT '1'
 );
 
 ```
