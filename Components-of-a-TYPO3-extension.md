@@ -2,7 +2,7 @@
 
 ## Making the extension installable
 
-* /composer.json
+* add `example-extension/composer.json`
   * composer name (invisible in Extension Manager)
   * composer type
   * extension description
@@ -30,3 +30,6 @@ A minimal example:
   }
 }
 ```
+
+* add `example-extension/Resources/Public/Icons/Extension.svg`
+
