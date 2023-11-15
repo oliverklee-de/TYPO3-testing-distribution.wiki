@@ -33,7 +33,9 @@ A minimal example:
 
 * add `example-extension/Resources/Public/Icons/Extension.svg`
 
-## Create Database Model
+## Make a new Database Model accessible via TYPO3 backend
+
+### Create SQL database schema
 
 * add `example-extension/ext_tables.sql`
 * create database schema
@@ -49,3 +51,15 @@ CREATE TABLE tx_exampleextension_domain_model_example (
 );
 
 ```
+
+### Create TCA configuration
+
+* add `./Configuration/TCA/{table name}.php`
+  * in the example: `example-extension/Configuration/TCA/tx_exampleextension_domain_model_example.php`
+* the TCA configures types, validation and backend-UI-related stuff for each entity property
+  * see [Documentation](https://docs.typo3.org/m/typo3/reference-tca/main/en-us/) for further information
+* add localization files
+  * `./Resources/Private/Language/locallang_db.xlf`
+  * `./Resources/Private/Language/de.locallang_db.xlf`
+* add table icon
+  * `./Resources/Public/Icons/{entity name}.svg`
