@@ -33,3 +33,16 @@ A minimal example:
 
 * add `example-extension/Resources/Public/Icons/Extension.svg`
 
+## Create Database Model
+
+* add `example-extension/ext_tables.sql`
+* create database table for model example
+ * table name has following structure: `tx_{extension key without underscores}_domain_model_{model name}`
+```sql
+CREATE TABLE tx_exampleextension_domain_model_example (
+    title       varchar(255)     DEFAULT ''  NOT NULL,
+    description text             DEFAULT '',
+    isFancy     tinyint(1)       DEFAULT '1'
+);
+
+```
