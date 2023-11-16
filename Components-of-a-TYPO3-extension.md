@@ -63,3 +63,18 @@ CREATE TABLE tx_exampleextension_domain_model_example (
   * `./Resources/Private/Language/de.locallang_db.xlf`
 * add table icon
   * `./Resources/Public/Icons/{entity name}.svg`
+
+## Making data persistable by Extbase
+
+### Create an entity class and repository
+
+* add `./Classes/Domain/Model/{entity name}.php`
+  * extend `TYPO3\CMS\Extbase\DomainObject\AbstractEntity`
+  * add database columns as class properties
+  * add getter and setter for each property
+* add `./Classes/Domain/Repository/{entity name}Repository.php`
+  * extend `TYPO3\CMS\Extbase\Persistence\Repository`
+* add tests
+  * test getters and setters for entity class
+  * test find methods of repository
+  * test if test subject is instance of correct super class
